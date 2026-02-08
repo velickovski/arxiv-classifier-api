@@ -1,7 +1,8 @@
 # ArXiv Research Paper Classifier API
 
 A Django REST API that classifies research paper abstracts into academic categories using a fine-tuned BERT model.
-
+## Notebook model:
+https://www.kaggle.com/code/velickovski/arxiv-iris 
 ## Categories
 - Physics
 - Mathematics
