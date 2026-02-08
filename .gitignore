@@ -1,0 +1,40 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# ML Model (too large for GitHub)
+ml_model/bert_arxiv_classifier/pytorch_model.bin
+ml_model/bert_arxiv_classifier/tf_model.h5
+ml_model/bert_arxiv_classifier/model.safetensors
+*.h5
+*.bin
+*.safetensors
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

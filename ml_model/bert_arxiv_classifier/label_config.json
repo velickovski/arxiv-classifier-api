@@ -1,0 +1,19 @@
+{
+  "label_to_category": {
+    "0": "biology",
+    "1": "computer_science",
+    "2": "mathematics",
+    "3": "physics",
+    "4": "social_sciences"
+  },
+  "category_to_label": {
+    "biology": 0,
+    "computer_science": 1,
+    "mathematics": 2,
+    "physics": 3,
+    "social_sciences": 4
+  },
+  "num_classes": 5,
+  "model_name": "bert-base-uncased",
+  "max_length": 256
+}
